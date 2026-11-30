@@ -4,7 +4,7 @@
   "name": "Bitwarden",
   "description": "Secure password manager.",
   "version": "2026.8.0",
-  "image": "ghcr.io/containerpak/bitwarden@sha256:3da7f9e209d10a14b2a9efaac764dedc49b140d07cd31daa062633b77b25215f",
+  "image": "ghcr.io/containerpak/bitwarden@sha256:e2961beb8a3d0342c0186fc957da19bce25d210dfa468a96f314539748a9fcd0",
   "binaries": [
     "/usr/bin/bitwarden"
   ],
